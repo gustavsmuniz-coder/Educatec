@@ -1,23 +1,35 @@
-# Galeria do projeto — como preparar as evidências
+# Galeria do EducaTech VR
 
-Os cartões ilustrados ajudam a identificar o projeto, mas **imagens reais do trabalho no Blender e no Unity** são as melhores evidências para um portfólio.
+## Maquete e visita
 
-## Imagens recomendadas
+### Vista externa
 
-| Arquivo sugerido | O que mostrar | Legenda sugerida |
-|---|---|---|
-| `assets/galeria/fachada-blender.png` | Prédio escolar visto de frente | Fachada modelada por Gustavo no Blender |
-| `assets/galeria/vista-geral-blender.png` | Perspectiva geral da escola | Modelo 3D completo do prédio escolar |
-| `assets/galeria/vista-superior-blender.png` | Distribuição/volumetria vista de cima | Vista superior da modelagem |
-| `assets/galeria/cena-unity.png` | Cena real aberta no Unity | Ambiente do projeto no Unity — trabalho em equipe |
+![Vista em perspectiva da maquete, com marcadores dos três pavimentos](../assets/galeria/laboratorio-3d.png)
 
-Esses caminhos são **sugestões**. Os arquivos ainda não foram incluídos no repositório. Não foram usados exemplos fictícios como se fossem capturas do projeto.
+Visão geral do prédio com os controles do laboratório no navegador.
 
-## Cuidados antes de publicar
+### Segundo andar
 
-1. Priorize PNG ou JPG legíveis, sem informações pessoais de colegas ou professores na interface.
-2. Verifique se a imagem corresponde ao arquivo real e indique o que foi feito por você e pelo grupo.
-3. Confira se a equipe autoriza divulgar materiais e arquivos do projeto.
-4. Se for publicar arquivos do Unity/Blender, revise tamanho, dependências e eventuais dados privados antes.
+![Vista superior do segundo andar, com salas, corredores e carteiras](../assets/galeria/segundo-andar.png)
 
-Quando as imagens forem adicionadas, atualize a seção **Galeria** do [README principal](../README.md) para exibi-las.
+Um pavimento selecionado no visualizador para observar a disposição dos ambientes.
+
+### Navegação em primeira pessoa
+
+![Escada do prédio vista a partir da entrada, com o controle de movimento na tela](../assets/galeria/primeira-pessoa.png)
+
+Ponto inicial do percurso interativo, junto ao acesso do prédio.
+
+## Modelagem no Blender
+
+| Rampa lateral | Visor Meta Quest 2 |
+| --- | --- |
+| ![Modelo da rampa com patamares e guarda-corpos](../assets/galeria/rampa-lateral.jpg) | ![Modelo branco do Meta Quest 2 em perspectiva mostrando a faixa](../assets/galeria/meta-quest-2.png) |
+| Estrutura de acesso incorporada à maquete. | Estudo da forma do visor e da faixa de ajuste. |
+
+| Caneca | Donut |
+| --- | --- |
+| ![Caneca cinza com alça modelada no Blender](../assets/galeria/caneca.png) | ![Donut cinza com cobertura modelada no Blender](../assets/galeria/donut.png) |
+| Exercício de volume e modelagem da alça. | Exercício de forma, proporção e cobertura. |
+
+[Voltar ao projeto](../README.md) · [Explorar a maquete](https://educatecvr.netlify.app/#laboratorio)
