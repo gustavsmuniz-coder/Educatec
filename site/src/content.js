@@ -1,14 +1,22 @@
 export const content = {
-  school: 'CEEINFOR Mãe Stella',
   event: 'Bahia Tech Experience',
   hero: {
     title: 'Realidade virtual para explorar o que se aprende em sala',
-    subtitle: 'Conheça o EducaTech VR, projeto de realidade virtual do CEEINFOR Mãe Stella.',
+    subtitle: 'Conheça o EducaTech VR, um projeto educacional de realidade virtual.',
     media: null,
   },
   lab: {
     label: 'Modelo do Unity',
     description: 'Gire o modelo do laboratório ou selecione um pavimento para ver seu interior.',
+  },
+  project: {
+    description: 'O EducaTech VR propõe implantar um laboratório de realidade virtual no CEEINFOR Mãe Stella, em Salvador (BA). A maquete interativa e a visita virtual apresentam como os espaços do laboratório poderiam ser organizados.',
+    applications: [
+      { title: 'Ciências', description: 'Explorar o corpo humano em 3D e visualizar fenômenos científicos difíceis de observar em sala.' },
+      { title: 'História e cultura', description: 'Visitar museus, ambientes históricos e lugares distantes em experiências virtuais.' },
+      { title: 'Prática e simulação', description: 'Realizar atividades em ambientes virtuais controlados, com orientação do professor e reflexão depois da experiência.' },
+    ],
+    research: 'O trabalho de conclusão de curso (TCC) se baseou em revisão bibliográfica e análise qualitativa. A proposta é começar com um piloto no CEEINFOR Mãe Stella para acompanhar o interesse, a participação e a aprendizagem dos estudantes.',
   },
   stations: [
     {
@@ -33,20 +41,32 @@ export const content = {
   activity: {
     media: {
       type: 'video',
-      src: 'midias/demo-maquete-ceeinfor.webm',
-      poster: 'midias/demo-maquete-ceeinfor.webp',
-      alt: 'Vídeo da maquete interativa do CEEINFOR, com vista externa e dos três pavimentos.',
-      caption: 'Demonstração da maquete interativa no navegador, sem áudio.',
+      src: 'midias/visita-laboratorio.mp4',
+      poster: 'midias/visita-laboratorio.webp',
+      alt: 'Visita virtual ao laboratório, da fachada às salas de robótica, informática e realidade virtual.',
+      caption: 'Visita guiada ao laboratório virtual, com trilha instrumental.',
+      captions: 'midias/visita-laboratorio-pt.vtt',
+      captionsEn: 'midias/visita-laboratorio-en.vtt',
     },
     captions: [
-      { title: 'O desafio', description: 'Reconhecer como os espaços de prática do CEEINFOR Mãe Stella se organizam e identificar onde acontecem as atividades de aula.' },
+      { title: 'O desafio', description: 'Reconhecer como os espaços de prática do laboratório se organizam e identificar onde acontecem as atividades de aula.' },
       { title: 'Dentro da experiência', description: 'O aluno explora o prédio virtual, observa salas e corredores e compara os três pavimentos. A maquete do site mostra esses ambientes no navegador.' },
-      { title: 'O que a atividade trabalha', description: 'A atividade desenvolve orientação espacial e leitura de ambientes em 3D ao relacionar a posição das salas, dos acessos e do mobiliário.' },
+      { title: 'O que a atividade trabalha', description: 'A atividade propõe praticar orientação espacial e leitura de ambientes em 3D observando a posição das salas, dos acessos e do mobiliário.' },
     ],
   },
   gallery: [
-    { title: 'Caneca', category: 'Primeiros exercícios no Blender', description: 'O exercício apresenta a modelagem de um objeto do cotidiano, com atenção ao volume do corpo e à forma da alça.', mesh: null, final: null },
-    { title: 'Donut', category: 'Primeiros exercícios no Blender', description: 'A peça explora uma forma arredondada com abertura central e permite observar como o volume e as proporções definem a silhueta.', mesh: null, final: null },
+    {
+      title: 'Caneca',
+      category: 'Primeiros exercícios no Blender',
+      description: 'O exercício apresenta a modelagem de um objeto do cotidiano, com atenção ao volume do corpo e à forma da alça.',
+      final: { type: 'image', src: 'midias/caneca.png', alt: 'Caneca cinza com alça à direita, vista em perspectiva no Blender.' },
+    },
+    {
+      title: 'Donut',
+      category: 'Primeiros exercícios no Blender',
+      description: 'A peça explora uma forma arredondada com abertura central e permite observar como o volume e as proporções definem a silhueta.',
+      final: { type: 'image', src: 'midias/donut.png', alt: 'Vista lateral de um donut cinza com cobertura modelada no Blender.' },
+    },
   ],
   recentWork: [
     {
@@ -56,10 +76,10 @@ export const content = {
       final: { type: 'image', src: 'midias/rampa-lateral-ed01.jpg', alt: 'Vista do modelo da rampa lateral e seus guarda-corpos no Blender' },
     },
     {
-      title: 'Estacionamento frontal do ED.01',
+      title: 'Meta Quest 2',
       category: 'Modelagem no Blender',
-      description: 'A vista do Blender mostra o acesso de veículos, as vagas e a faixa de pedestres da área frontal.',
-      final: { type: 'image', src: 'midias/estacionamento-frontal-ed01.jpg', alt: 'Vista do modelo do estacionamento frontal com vagas e faixa de pedestres no Blender' },
+      description: 'O modelo 3D destaca o visor, as câmeras frontais e a faixa de ajuste do óculos de realidade virtual.',
+      final: { type: 'image', src: 'midias/meta-quest-2.png', alt: 'Visor branco Meta Quest 2 em perspectiva' },
     },
   ],
   team: [
